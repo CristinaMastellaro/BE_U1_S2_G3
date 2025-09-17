@@ -1,0 +1,5 @@
+package entities;
+
+public enum Status {
+    REQUEST_SENT, REQUEST_IN_ELABORATION, PACKAGE_SENT, PACKAGE_RECIEVED
+}
